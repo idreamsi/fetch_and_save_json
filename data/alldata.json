@@ -1,13 +1,13 @@
 {
-  "update_time": "2026-12-05 03:17:13",
+  "update_time": "2026-12-05 09:40:09",
   "digikala": {
     "gold18": {
-      "price": 0,
-      "ttl": 0
+      "price": 266364,
+      "ttl": 60
     },
     "silver999": {
-      "price": 0,
-      "ttl": 0
+      "price": 4554,
+      "ttl": 60
     }
   },
   "currency_rates": [
@@ -35,7 +35,7 @@
   "gold_rates": [
     {
       "price_title": "طلای آبشده",
-      "last_price": "113650000",
+      "last_price": "1138370000",
       "price_change": 0
     },
     {
