@@ -1,12 +1,12 @@
 {
-  "update_time": "2026-12-17 23:01:24",
+  "update_time": "2026-12-18 02:35:00",
   "digikala": {
     "gold18": {
-      "price": 252853,
+      "price": 252893,
       "ttl": 60
     },
     "silver999": {
-      "price": 4009,
+      "price": 4004,
       "ttl": 60
     }
   },
@@ -14,39 +14,39 @@
     {
       "price_title": "دلار",
       "last_price": "2865000",
-      "price_change": -0.35
+      "price_change": 0
     },
     {
       "price_title": "یورو",
       "last_price": "3104200",
-      "price_change": 0.38
+      "price_change": 0
     },
     {
       "price_title": "پوند",
       "last_price": "3697000",
-      "price_change": 0.42
+      "price_change": 0
     },
     {
       "price_title": "درهم",
       "last_price": "788810",
-      "price_change": 0.01
+      "price_change": 0
     }
   ],
   "gold_rates": [
     {
       "price_title": "طلای آبشده",
       "last_price": "1087650000",
-      "price_change": 0.28
+      "price_change": 0
     },
     {
       "price_title": "طلای ۱۸ عیار",
       "last_price": "251408000",
-      "price_change": 0.33
+      "price_change": 0
     },
     {
       "price_title": "طلای ۲۴ عیار",
       "last_price": "335207000",
-      "price_change": 0.33
+      "price_change": 0
     }
   ]
 }
