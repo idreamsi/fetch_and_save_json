@@ -1,12 +1,12 @@
 {
-  "update_time": "2026-12-27 00:32:58",
+  "update_time": "2026-12-27 04:17:02",
   "digikala": {
     "gold18": {
-      "price": 247864,
+      "price": 248407,
       "ttl": 60
     },
     "silver999": {
-      "price": 3917,
+      "price": 3920,
       "ttl": 60
     }
   },
@@ -36,7 +36,7 @@
     {
       "price_title": "طلای آبشده",
       "last_price": "1080550000",
-      "price_change": -0
+      "price_change": 0
     },
     {
       "price_title": "طلای ۱۸ عیار",
