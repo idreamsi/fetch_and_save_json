@@ -1,13 +1,13 @@
 {
-  "update_time": "2027-01-01 15:09:12",
+  "update_time": "2027-01-01 22:32:56",
   "digikala": {
     "gold18": {
-      "price": 0,
-      "ttl": 0
+      "price": 252098,
+      "ttl": 60
     },
     "silver999": {
-      "price": 0,
-      "ttl": 0
+      "price": 4105,
+      "ttl": 60
     }
   },
   "currency_rates": [
