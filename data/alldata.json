@@ -1,5 +1,5 @@
 {
-  "update_time": "2027-01-02 18:06:48",
+  "update_time": "2027-01-02 23:10:30",
   "digikala": {
     "gold18": {
       "price": 0,
@@ -10,22 +10,27 @@
       "ttl": 0
     }
   },
-  "currency_rates": [],
-  "gold_rates": [
+  "currency_rates": [
     {
-      "price_title": "طلای آبشده",
-      "last_price": "1042010000",
-      "price_change": -5.3
+      "price_title": "دلار",
+      "last_price": "2920000",
+      "price_change": -1.01
     },
     {
-      "price_title": "طلای ۱۸ عیار",
-      "last_price": "240551000",
-      "price_change": -5.3
+      "price_title": "یورو",
+      "last_price": "3119800",
+      "price_change": -1.15
     },
     {
-      "price_title": "طلای ۲۴ عیار",
-      "last_price": "320732000",
-      "price_change": -5.3
+      "price_title": "پوند",
+      "last_price": "3743600",
+      "price_change": -1.02
+    },
+    {
+      "price_title": "درهم",
+      "last_price": "806000",
+      "price_change": -0.77
     }
-  ]
+  ],
+  "gold_rates": []
 }
